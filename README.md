@@ -1,1 +1,1 @@
-# eurorack-grayscale
+Technical documentation and source files for synthesizer modules developed by [Grayscale](https://grayscale.info/) and [1979](https://1979.ws/).
